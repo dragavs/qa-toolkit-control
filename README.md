@@ -2,6 +2,8 @@
 
 The on/off switch for the **Traction QA Toolkit (QA)** extension. Every installed copy reads [`control.json`](control.json) every 5 minutes and on each Traction page load.
 
+**What's new in each version:** see [CHANGELOG.md](CHANGELOG.md).
+
 ## How to use it
 
 Open `control.json`, click the pencil icon to edit, change a value, then click **Commit changes**.
