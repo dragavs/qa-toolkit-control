@@ -4,6 +4,11 @@ What changed in each version of the **Traction QA Toolkit (QA)**, newest first. 
 
 **To update:** replace the files in your toolkit folder with the ones from the new zip. Then press the reload arrow on the extension's card in `chrome://extensions` and refresh Traction. Keep using the same folder, so your Email count stays.
 
+## 1.4.0 - 1 Dec 2026
+
+- **The toolkit can share who is using it with your team lead:** your Traction name, your Email counter and the toolkit version. It's sent at most every 10 minutes while a Traction QA page is open. Nothing about your leads is shared.
+- While this is switched on, a line at the bottom of the panel says so: "Your name, Email count and toolkit version are shared with your team lead."
+
 ## 1.3.0 - 1 Dec 2026
 
 - **The toolkit appears only on Traction's QA pages** (`traction.technologyadvice.com/qa/...`) and on LinkedIn profiles. It no longer shows on the rest of Traction.
