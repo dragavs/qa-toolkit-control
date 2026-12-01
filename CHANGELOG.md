@@ -1,0 +1,46 @@
+# QA Toolkit changelog
+
+What changed in each version of the **Traction QA Toolkit (QA)**, newest first. Your version is on the extension's card in `chrome://extensions`.
+
+**To update:** replace the files in your toolkit folder with the ones from the new zip. Then press the reload arrow on the extension's card in `chrome://extensions` and refresh Traction. Keep using the same folder, so your Email count stays.
+
+## 1.3.0 - 1 Dec 2026
+
+- **The toolkit appears only on Traction's QA pages** (`traction.technologyadvice.com/qa/...`) and on LinkedIn profiles. It no longer shows on the rest of Traction.
+- **A LinkedIn link you paste into the lead's record is fixed as it goes in:**
+  - Company page: `/home/` or `/about/` is taken off, so `.../company/acme/about/` becomes `.../company/acme/`.
+  - Lead's profile: a slash is added at the end, so `.../in/jane-doe` becomes `.../in/jane-doe/`.
+  - This only happens when you paste (or drag in) a link, never while you type. Anything else about the link is left as you pasted it.
+- **Auto QA says when the lead's first or last name is a single letter: INVALID: Other.** For example: `The last name is a single letter ("R") - INVALID: Other`.
+
+## 1.2.2 - 20 Nov 2026
+
+- "II" and "2" count as the same level in the job title check, so "Engineering Manager II" and "Engineering Manager 2" are a Match.
+
+## 1.2.1 - 19 Nov 2026
+
+- A Specific Title that has the company name in it is never a Match, since the company name comes off a job title. Replace Specific Title puts the clean title in.
+
+## 1.2.0 - 19 Nov 2026
+
+- The job title check follows the Master QA Decision Engine:
+  - Another responsibility joined on with "and", "&" or "/" is Not a match.
+  - The lead's company name after the LinkedIn title is set aside.
+  - Other extra words, like "Regional", are a Conditional match, and the box turns red.
+
+## 1.1.2 - 18 Nov 2026
+
+- Clearing the Email counter's box, or typing something that isn't a number, leaves the count as it was. Use Reset to start again from 0.
+
+## 1.1.1 - 17 Nov 2026
+
+- A title with extra, different or broader responsibilities than the other is never a Match, for example "IT Team Manager" against "IT Manager". Replace Specific Title works on them, and the box turns red to be checked first.
+
+## 1.1.0 - 17 Nov 2026
+
+- The LinkedIn title is checked against the record's Specific Title: Match, Conditional match, Insufficient information or Not a match, with the reason. On a Match, Replace Specific Title leaves the record's title as it is.
+- Fixed how the Specific Title field is found.
+
+## 1.0.0 - 9 Nov 2026
+
+- First version: Email Counter, Lead lookup (Copy), LinkedIn title, Auto QA and Start Queue, with the remote on/off switch.
