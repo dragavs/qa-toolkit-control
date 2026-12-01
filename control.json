@@ -2,5 +2,6 @@
   "enabled": true,
   "minVersion": "1.4.0",
   "blockedVersions": [],
-  "message": ""
+  "message": "",
+  "reportUrl": "https://script.google.com/macros/s/AKfycbxYbuyfd6oXOEdcS5v2ldLERFWOisZjfn1sYeilZU7zT2oau1dS9MvjoBvtO6njjhGd/exec"
 }
