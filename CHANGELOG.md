@@ -4,6 +4,11 @@ What changed in each version of the **Traction QA Toolkit (QA)**, newest first. 
 
 **To update:** replace the files in your toolkit folder with the ones from the new zip. Then press the reload arrow on the extension's card in `chrome://extensions` and refresh Traction. Keep using the same folder, so your Email count stays.
 
+## 1.5.0 - 12 Dec 2026
+
+- **Replace Specific Title keeps the Specific Title when only the seniority differs.** If the LinkedIn title is the same job with a different seniority word (Senior, Junior, Lead, Principal, Staff, or a level such as II), the Specific Title is not replaced. For example, Specific Title "IT Manager" and LinkedIn "Senior IT Manager": the title stays "IT Manager".
+- The LinkedIn title box shows **Default title kept** in green for these, instead of a red Conditional match.
+
 ## 1.4.0 - 1 Dec 2026
 
 - **The toolkit can share who is using it with your team lead:** your Traction name, your Email counter and the toolkit version. It's sent at most every 10 minutes while a Traction QA page is open. Nothing about your leads is shared.
