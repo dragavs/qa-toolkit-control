@@ -4,6 +4,10 @@ What changed in each version of the **Traction QA Toolkit (QA)**, newest first. 
 
 **To update:** replace the files in your toolkit folder with the ones from the new zip. Then press the reload arrow on the extension's card in `chrome://extensions` and refresh Traction. Keep using the same folder, so your Email count stays.
 
+## 1.6.1 - 22 Dec 2026
+
+- **Updating is easier.** When a new version is required, the "Update required" screen has a **Download** button for the new zip, with the steps to update under it.
+
 ## 1.6.0 - 22 Dec 2026
 
 - **Auto QA's Vertical and Role suggestions are more accurate.** They use new rules and appear only when the job title clearly names one department or one level. When nothing is suggested, pick it yourself as usual.
