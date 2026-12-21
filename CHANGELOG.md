@@ -4,6 +4,15 @@ What changed in each version of the **Traction QA Toolkit (QA)**, newest first. 
 
 **To update:** replace the files in your toolkit folder with the ones from the new zip. Then press the reload arrow on the extension's card in `chrome://extensions` and refresh Traction. Keep using the same folder, so your Email count stays.
 
+## 1.6.0 - 22 Dec 2026
+
+- **Auto QA's Vertical and Role suggestions are more accurate.** They use new rules and appear only when the job title clearly names one department or one level. When nothing is suggested, pick it yourself as usual.
+- **Fixed:** titles with "Vice President" written out were suggested as C-Level. They are now suggested as Vice President. If you applied that suggestion before, check the Job Role on any lead you still have open.
+- **Replace Specific Title keeps the Specific Title when LinkedIn only adds detail** and the highest level is the same. For example, Specific Title "IT Manager" and LinkedIn "IT Strategy & Digital Transformation Manager": the title stays "IT Manager". The box shows **Default title kept** in green.
+  - A higher or different level, or a different job, is still replaced.
+  - If the LinkedIn title is really another job, type it in yourself.
+- "MIS" and "Management Information Systems" count as the same in the job title check.
+
 ## 1.5.0 - 12 Dec 2026
 
 - **Replace Specific Title keeps the Specific Title when only the seniority differs.** If the LinkedIn title is the same job with a different seniority word (Senior, Junior, Lead, Principal, Staff, or a level such as II), the Specific Title is not replaced. For example, Specific Title "IT Manager" and LinkedIn "Senior IT Manager": the title stays "IT Manager".
