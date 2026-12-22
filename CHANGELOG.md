@@ -4,6 +4,17 @@ What changed in each version of the **Traction QA Toolkit (QA)**, newest first. 
 
 **To update:** replace the files in your toolkit folder with the ones from the new zip. Then press the reload arrow on the extension's card in `chrome://extensions` and refresh Traction. Keep using the same folder, so your Email count stays.
 
+## 1.7.0 - 22 Dec 2026
+
+- **Replace Specific Title also sets the Job Vertical and Job Role.**
+  - **When the LinkedIn title is put in,** they follow the LinkedIn title.
+  - **When the Specific Title is kept,** they follow the Specific Title.
+  - **If the title doesn't clearly name one department or one level,** that field is left as it is, and the message tells you, for example "Title replaced; set Role Director; Vertical left for you". Check both before you submit.
+- **Risk Management and Risk Manager are suggested as Finance** when Risk is the only department in the title.
+- **Replace keeps the Specific Title in fewer cases.** It now puts the LinkedIn title in for:
+  - a Project, Program, Product or Account Director, Head or VP against a plain Director, Head or VP, as it already did for Managers;
+  - a title for someone who works for a leader, for example "Chief of Staff / Executive Assistant to the CEO" against "CEO". Executive Assistant, Chief of Staff and Secretary count as a different job.
+
 ## 1.6.1 - 22 Dec 2026
 
 - **Updating is easier.** When a new version is required, the "Update required" screen has a **Download** button for the new zip, with the steps to update under it.
