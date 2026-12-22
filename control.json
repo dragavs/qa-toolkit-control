@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "minVersion": "1.6.1",
+  "minVersion": "1.7.0",
   "blockedVersions": [],
-  "message": "Download the new version: https://github.com/dragavs/qa-toolkit-control/releases/download/v1.6.1/traction-qa-toolkit-qa-1.6.1-chrome.zip - then replace the files in your toolkit folder with the ones from the zip, press the reload arrow on the extension's card in chrome://extensions and refresh Traction. Keep using the same folder, so your Email count stays.",
+  "message": "Download the new version: https://github.com/dragavs/qa-toolkit-control/releases/download/v1.7.0/traction-qa-toolkit-qa-1.7.0-chrome.zip - then replace the files in your toolkit folder with the ones from the zip, press the reload arrow on the extension's card in chrome://extensions and refresh Traction. Keep using the same folder, so your Email count stays.",
   "reportUrl": "https://script.google.com/macros/s/AKfycbxYbuyfd6oXOEdcS5v2ldLERFWOisZjfn1sYeilZU7zT2oau1dS9MvjoBvtO6njjhGd/exec"
 }
