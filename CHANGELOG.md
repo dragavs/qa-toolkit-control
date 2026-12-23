@@ -4,6 +4,19 @@ What changed in each version of the **Traction QA Toolkit (QA)**, newest first. 
 
 **To update:** replace the files in your toolkit folder with the ones from the new zip. Then press the reload arrow on the extension's card in `chrome://extensions` and refresh Traction. Keep using the same folder, so your Email count stays.
 
+## 1.8.0 - 23 Dec 2026
+
+Auto QA's Vertical and Role suggestions, and the Vertical and Role that Replace Specific Title sets, follow new rules:
+
+- **The highest level is the Job Role.** The levels from lowest to highest: Staff, Manager, Director, Vice President, C-Level. Before, a title with two levels got no Role.
+  - "VP Sales & Director" is Vice President, and "Vice President & CFO" is C-Level.
+  - Any Chief is C-Level, for example "Chief of Staff" or "Chief Engineer", and so are short forms such as CFO, CTO, CIO, CEO, COO, CAO and CSO.
+  - Owner-level titles still get no Role. Pick it yourself.
+- **"Assistant" before a level is that level.** "Assistant Manager" is Manager, "Assistant Director" is Director, and "Assistant Controller" is Finance, C-Level. An assistant *to* someone, such as "Assistant to the Controller", is Staff.
+- **A major department wins over Operations.** The major departments are IT, Customer Service, HR, Sales, Marketing and Finance. "IT Manager & Director of Operations" is IT, and "Director of Operations and Finance" is Finance.
+- **Business Development is Sales**, unless another major department is named with it: "Marketing & Business Development Manager" is Marketing.
+- **"Employee-Owner" is not the owner level.** "Employee-Owner, IT Manager" is IT and Manager.
+
 ## 1.7.0 - 22 Dec 2026
 
 - **Replace Specific Title also sets the Job Vertical and Job Role.**
