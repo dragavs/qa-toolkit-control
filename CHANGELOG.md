@@ -4,6 +4,17 @@ What changed in each version of the **Traction QA Toolkit (QA)**, newest first. 
 
 **To update:** replace the files in your toolkit folder with the ones from the new zip. Then press the reload arrow on the extension's card in `chrome://extensions` and refresh Traction. Keep using the same folder, so your Email count stays.
 
+## 1.9.0 - 23 Dec 2026
+
+Auto QA's Role suggestion, and the Role that Replace Specific Title sets:
+
+- **The owner level is the highest Job Role** ("Board Member, Owner, President, Founder"). It covers President (not Vice President), Founder, Co-Founder, Proprietor, Owner as a title of its own, and "Business Owner" as the whole title. For example, "President & CEO" and "Founder & CTO" are the owner level.
+  - A product, project or process owner, an employee-owner, and an Owner beside a Manager are not. Pick those yourself.
+- **An Executive Director of a department is C-Level**, for example "Executive Director, Organizational Strategy & Planning". **"Executive Director" on its own is the owner level.**
+  - Beside a CEO, COO, CAO or CSO, and for Deputy and Non-Executive Directors, nothing is suggested. Pick it yourself.
+
+This update is optional for now: your current version keeps working.
+
 ## 1.8.0 - 23 Dec 2026
 
 Auto QA's Vertical and Role suggestions, and the Vertical and Role that Replace Specific Title sets, follow new rules:
