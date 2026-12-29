@@ -4,6 +4,16 @@ What changed in each version of the **Traction QA Toolkit (QA)**, newest first. 
 
 **To update:** replace the files in your toolkit folder with the ones from the new zip. Then press the reload arrow on the extension's card in `chrome://extensions` and refresh Traction. Keep using the same folder, so your Email count stays.
 
+## 1.10.0 - 29 Dec 2026
+
+Auto QA's Role suggestion, and Replace Specific Title:
+
+- **"CEO Office" is Staff.** It means someone working under a leader's office, with no level of their own. The same goes for "CIO Office" and "Chief Information Officer, Office".
+  - Other words in the title still give the level: "Head of CEO Office" is Director, and "Manager, CFO Office" is Manager.
+- **Replace Specific Title replaces the title when LinkedIn's adds a major department** (IT, HR, Customer Service, Sales, Marketing or Finance) that the default does not have. For example, "HR Data Center Manager" against the default "Data Center Manager". Before, the default was kept as "only more detail".
+
+This update is optional for now: your current version keeps working.
+
 ## 1.9.0 - 23 Dec 2026
 
 Auto QA's Role suggestion, and the Role that Replace Specific Title sets:
